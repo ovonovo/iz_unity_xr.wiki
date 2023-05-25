@@ -1,5 +1,3 @@
-# Animation vorwärts und rückwärts abspielen
-
 ```cs
 using UnityEngine;
 
