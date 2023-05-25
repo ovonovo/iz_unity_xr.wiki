@@ -1,5 +1,3 @@
-# PNC-PlayerController
-
 ![](https://www.burg-halle.de/mmvr-intern/wp-content/uploads/2023/03/PlayerControllsCanvas-1024x620.png)
 
 Der PNC und WASD Controller sind ausschließlich für die Steuerung am Desktop-PC. Für VR muss ein zweites System angelegt werden. Das kann in einer extra Szene passieren oder indem eins der beiden Systeme in der Szene temporär zu und weggeschaltet wird.
