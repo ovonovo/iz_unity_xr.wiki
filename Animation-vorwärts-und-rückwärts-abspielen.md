@@ -23,7 +23,7 @@ Setzt man einfach den `animator.speed` auf `-1` bekommt man folgende Fehlermeldu
 
 Eine negative Animator Geschwindigkeit lässt sich über den `Multiplier`-Parameter im Animation-Clip erzielen.
 
-![](img/animSpeed_mult_neg.png)
+![](https://www.burg-halle.de/mmvr-intern/wp-content/uploads/2023/05/animSpeed_mult_neg.png)
 
 Dann funktioniert das folgende Script.
 
